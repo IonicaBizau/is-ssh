@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Checks if an input value is a ssh url or not.
 
 #### Params
-
 - **String|Array** `input`: The input url or an array of protocols.
 
 #### Return
