@@ -1,6 +1,6 @@
 {
   "name": "is-ssh",
-  "version": "1.4.2",
+  "version": "2.0.0",
   "description": "Check if an input value is a ssh url or not.",
   "main": "lib/index.js",
   "directories": {
