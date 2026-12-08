@@ -39,6 +39,11 @@ var input = [
   , ["~/path/to/repo.git", false]
   , ["file:///path/to/repo.git/", false]
   , ["file://~/path/to/repo.git/", false]
+
+    // Data URIs
+  , ["data:text/html;charser=UTF-8,<html></html>", false]
+  , ["data:,Hello%2C%20World!", false]
+  , ["data:text/plain;base64,SGVsbG8sIFdvcmxkIQ==", false]
 ];
 
 tester.describe("check urls", test => {
