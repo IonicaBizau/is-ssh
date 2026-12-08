@@ -119,7 +119,8 @@ console.log(isSsh("file://~/path/to/repo.git/"));
 
 ## :memo: Documentation
 
-### `isSsh(input)`
+### `isSsh(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Checks if an input value is a ssh url or not.
 
 #### Params
